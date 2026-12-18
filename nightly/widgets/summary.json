@@ -1,1 +1,1 @@
-{"reportName":"Allure Report","testRuns":[],"statistic":{"failed":22,"broken":0,"skipped":0,"passed":61,"unknown":0,"total":83},"time":{"start":1797473469047,"stop":1797473529574,"duration":60527,"minDuration":479,"maxDuration":2470,"sumDuration":60326}}
+{"reportName":"Allure Report","testRuns":[],"statistic":{"failed":21,"broken":0,"skipped":0,"passed":62,"unknown":0,"total":83},"time":{"start":1797559797105,"stop":1797559832510,"duration":35405,"minDuration":271,"maxDuration":1617,"sumDuration":35182}}
