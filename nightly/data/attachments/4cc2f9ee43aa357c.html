@@ -1,0 +1,34 @@
+<div>PUT to https://fakerestapi.azurewebsites.net/api/v1/Books/101</div>
+
+<h4>Body</h4>
+<div>
+    <pre class="preformated-text">
+{
+    &quot;id&quot;: 33,
+    &quot;title&quot;: &quot;The Wings of the Dove&quot;,
+    &quot;description&quot;: &quot;Voluptatem voluptatem rerum rem magnam fugiat natus omnis rem tempore sed praesentium a.&quot;,
+    &quot;pageCount&quot;: 775,
+    &quot;excerpt&quot;: &quot;Voluptatum minus harum ut perferendis perferendis nihil incidunt. Repellat dolores a dolorem. Impedit eveniet eius illo voluptates. Tenetur qui perferendis.&quot;,
+    &quot;publishDate&quot;: &quot;08/15/2023&quot;
+}    </pre>
+</div>
+
+<h4>Headers</h4>
+<div>
+        <div>Accept: */*</div>
+        <div>Content-Type: application/json</div>
+</div>
+
+
+
+<h4>Curl</h4>
+<div>
+curl -v -X PUT &#39;https://fakerestapi.azurewebsites.net/api/v1/Books/101&#39; -H &#39;Accept: */*&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;id&quot;: 33,
+    &quot;title&quot;: &quot;The Wings of the Dove&quot;,
+    &quot;description&quot;: &quot;Voluptatem voluptatem rerum rem magnam fugiat natus omnis rem tempore sed praesentium a.&quot;,
+    &quot;pageCount&quot;: 775,
+    &quot;excerpt&quot;: &quot;Voluptatum minus harum ut perferendis perferendis nihil incidunt. Repellat dolores a dolorem. Impedit eveniet eius illo voluptates. Tenetur qui perferendis.&quot;,
+    &quot;publishDate&quot;: &quot;08/15/2023&quot;
+}&#39;
+</div>
