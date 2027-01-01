@@ -1,0 +1,34 @@
+<div>POST to https://fakerestapi.azurewebsites.net/api/v1/Books</div>
+
+<h4>Body</h4>
+<div>
+    <pre class="preformated-text">
+{
+    &quot;id&quot;: 182,
+    &quot;title&quot;: &quot;A Scanner Darkly&quot;,
+    &quot;description&quot;: &quot;Delectus asperiores illo doloribus illo non et libero nobis doloribus.&quot;,
+    &quot;pageCount&quot;: 736,
+    &quot;excerpt&quot;: &quot;Eos minima sed voluptas. Incidunt eligendi praesentium omnis ratione excepturi voluptatum mollitia. Recusandae nam consequatur voluptatibus. Quod natus officiis quod.&quot;,
+    &quot;publishDate&quot;: &quot;2027-01-01T02:11:06.711804728&quot;
+}    </pre>
+</div>
+
+<h4>Headers</h4>
+<div>
+        <div>Accept: */*</div>
+        <div>Content-Type: application/json</div>
+</div>
+
+
+
+<h4>Curl</h4>
+<div>
+curl -v -X POST &#39;https://fakerestapi.azurewebsites.net/api/v1/Books&#39; -H &#39;Accept: */*&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;id&quot;: 182,
+    &quot;title&quot;: &quot;A Scanner Darkly&quot;,
+    &quot;description&quot;: &quot;Delectus asperiores illo doloribus illo non et libero nobis doloribus.&quot;,
+    &quot;pageCount&quot;: 736,
+    &quot;excerpt&quot;: &quot;Eos minima sed voluptas. Incidunt eligendi praesentium omnis ratione excepturi voluptatum mollitia. Recusandae nam consequatur voluptatibus. Quod natus officiis quod.&quot;,
+    &quot;publishDate&quot;: &quot;2027-01-01T02:11:06.711804728&quot;
+}&#39;
+</div>
